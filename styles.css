@@ -99,6 +99,9 @@ nav {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    max-width: 600 px;
+    margin: 0 auto;
+    text-align: center;
 }
 
 .about-me__picture--mask {
@@ -112,11 +115,8 @@ nav {
 
 .about-me__picture {
     width: 100%;
+    transform: scale (1.5);
 }
-
-/* Improving my own picture */
-transform: scale (1.5);
-padding-top: 8px;
 
 .about-me--info--title{
     margin-bottom: 16px;
@@ -125,4 +125,17 @@ padding-top: 8px;
 .about-me__info--para {
     font-size: 20px;
     margin-bottom: 28px;
+}
+
+.about__me--link {
+    font-size: 20px;
+    color: #242424;
+    text-decoration: none;
+    padding: 0 16px;
+}
+
+.fa-user{
+    font-size: 32px;
+    color: lightcoral;
+
 }
